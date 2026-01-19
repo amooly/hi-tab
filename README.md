@@ -43,3 +43,4 @@ src/
 - [ ] **Tab Groups Support**: Visualize and manage Chrome Tab Groups on the dashboard.
 - [ ] **Session Persistence**: Save snapshots of windows to restore them later.
 - [ ] **Auth**: Simple user pairing/login for secure cloud sync.
+- [ ] **Smart AI Search**: Use Chrome's built-in **Gemini Nano** to automatically summarize and tag tabs, enabling semantic search and "God Mode" filtering by content.
